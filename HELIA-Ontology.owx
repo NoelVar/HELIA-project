@@ -1,0 +1,732 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/varno/ontologies/2025/10/HELIA"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/varno/ontologies/2025/10/HELIA">
+    <Prefix name="" IRI="http://www.semanticweb.org/varno/ontologies/2025/10/HELIA/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#ADHD"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Achalasia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Acromegaly"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Acupuncture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AcuteAndChronicPancreatitis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AcuteLymphoblasticLeukaemia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AddisonsDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AlexanderTechnique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AlzheimersDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Amniocentesis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Amyloidosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Anaemia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Asthma"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutoimmuneDiseases"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BelantamabMafodotin"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BipolarDisorder"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BloodTest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Bortezomib"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BulgingEyesExophthalmos"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Catarrh"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CerebralPalsy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chemotherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChronicBronchitis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChronicObstructivePulmonaryDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cirrhosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoccyxPain"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CognitiveBehaviouralTherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Condition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoronaryHeartDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CrohnsDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CysticFibrosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cytology"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Daratumumab"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dexamethasone"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Diabetes"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DiagnosticTest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dyslexia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DysphagiaSwallowingProblems"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Echinococcosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Electrocardiogram"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Emphysema"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gastroscopy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HeartPalpitations"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hiccups"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hydroxychloroquine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hyperhidrosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hypersomnia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ileostomy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Immunotherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Lenalidomide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Liaison"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LiquidBiopsy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Lupus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MRI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Methylphenidate"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MultipleSclerosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Myeloma"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NHSHealthCheck"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NorovirusInfection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OphthalmologicalAssessment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Photophobia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Pneumonia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RheumatoidArthritis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Shingles"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ShortnessOfBreath"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Symptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Thalassaemia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TirednessAndFatigue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Treatment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Tuberculosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UlcerativeColitis"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#causes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#diagnosedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSymptom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isSymptomOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#relatedTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresAssessment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#treatedWith"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#bodyMassIndex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AnaemiaCase1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LupusCase1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Symptom1"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#Anaemia"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#TirednessAndFatigue"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#AutoimmuneDiseases"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#CrohnsDisease"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#AutoimmuneDiseases"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#Lupus"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#CrohnsDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#AutoimmuneDiseases"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#CrohnsDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#Lupus"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Lupus"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#AutoimmuneDiseases"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Lupus"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#CrohnsDisease"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#TirednessAndFatigue"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isSymptomOf"/>
+            <Class IRI="#Anaemia"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#ADHD"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Achalasia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Acromegaly"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Acupuncture"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AcuteAndChronicPancreatitis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AcuteLymphoblasticLeukaemia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AddisonsDisease"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AlexanderTechnique"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AlzheimersDisease"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Amniocentesis"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Amyloidosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Anaemia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Asthma"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutoimmuneDiseases"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BelantamabMafodotin"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BipolarDisorder"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BloodTest"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Bortezomib"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BulgingEyesExophthalmos"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Catarrh"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CerebralPalsy"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chemotherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChronicBronchitis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChronicObstructivePulmonaryDisease"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cirrhosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoccyxPain"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CognitiveBehaviouralTherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoronaryHeartDisease"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CrohnsDisease"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CysticFibrosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cytology"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Daratumumab"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dexamethasone"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Diabetes"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dyslexia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DysphagiaSwallowingProblems"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Echinococcosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Electrocardiogram"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Emphysema"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gastroscopy"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HeartPalpitations"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Hiccups"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Hydroxychloroquine"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Hyperhidrosis"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Hypersomnia"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Ileostomy"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Immunotherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Lenalidomide"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Liaison"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LiquidBiopsy"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Lupus"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MRI"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Methylphenidate"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MultipleSclerosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Myeloma"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NHSHealthCheck"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NorovirusInfection"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OphthalmologicalAssessment"/>
+        <Class IRI="#DiagnosticTest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Photophobia"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Pneumonia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RheumatoidArthritis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Shingles"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ShortnessOfBreath"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Thalassaemia"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TirednessAndFatigue"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tuberculosis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UlcerativeColitis"/>
+        <Class IRI="#Condition"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#Anaemia"/>
+        <NamedIndividual IRI="#AnaemiaCase1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Lupus"/>
+        <NamedIndividual IRI="#LupusCase1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TirednessAndFatigue"/>
+        <NamedIndividual IRI="#Symptom1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <NamedIndividual IRI="#AnaemiaCase1"/>
+        <NamedIndividual IRI="#Symptom1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <NamedIndividual IRI="#LupusCase1"/>
+        <NamedIndividual IRI="#Symptom1"/>
+    </ObjectPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <ObjectProperty IRI="#isSymptomOf"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#causes"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#causes"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#diagnosedBy"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#diagnosedBy"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isSymptomOf"/>
+            <Class IRI="#Symptom"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isSymptomOf"/>
+            <Class IRI="#TirednessAndFatigue"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#relatedTo"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requiresAssessment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#requiresAssessment"/>
+            <Class IRI="#Treatment"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#treatedWith"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#treatedWith"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#causes"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#causes"/>
+            <Class IRI="#Symptom"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#diagnosedBy"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#diagnosedBy"/>
+            <Class IRI="#DiagnosticTest"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#Symptom"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isSymptomOf"/>
+            <Class IRI="#Anaemia"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isSymptomOf"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#relatedTo"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#relatedTo"/>
+            <Class IRI="#Condition"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requiresAssessment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#requiresAssessment"/>
+            <Class IRI="#DiagnosticTest"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#treatedWith"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#treatedWith"/>
+            <Class IRI="#Treatment"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#bodyMassIndex"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+
